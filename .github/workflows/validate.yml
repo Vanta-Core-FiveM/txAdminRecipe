@@ -1,0 +1,23 @@
+name: Validate recipe
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: '0 6 * * 1' # weekly: catches upstream resources that moved, renamed files or changed manifests
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate vanta.yaml against GitHub
+        run: node tools/validate_recipe.js --remote
+        env:
+          GH_TOKEN: ${{ github.token }}
