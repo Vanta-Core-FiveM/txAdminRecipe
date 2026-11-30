@@ -1,6 +1,6 @@
 # Vanta Core txAdmin Recipe
 
-Sets up a minimal FiveM roleplay server on [Vanta Core](https://github.com/Vanta-Core-FiveM/vanta-core) with [txAdmin](https://github.com/citizenfx/txAdmin): players can connect, create or pick a character, and spawn.
+Sets up a minimal FiveM roleplay server on [Vanta Core](https://github.com/Vanta-Core-FiveM/vanta-core) with [txAdmin](https://github.com/citizenfx/txAdmin): players can connect, create or pick a character, spawn, and interact with the world through targeting.
 
 ## Using it
 
@@ -17,7 +17,7 @@ Sets up a minimal FiveM roleplay server on [Vanta Core](https://github.com/Vanta
 
 | Folder | Contents |
 |---|---|
-| `[vanta]` | [vanta-core](https://github.com/Vanta-Core-FiveM/vanta-core), [vanta-multicharacter](https://github.com/Vanta-Core-FiveM/vanta-multicharacter), [vanta-spawn](https://github.com/Vanta-Core-FiveM/vanta-spawn) |
+| `[vanta]` | [vanta-core](https://github.com/Vanta-Core-FiveM/vanta-core), [vanta-multicharacter](https://github.com/Vanta-Core-FiveM/vanta-multicharacter), [vanta-spawn](https://github.com/Vanta-Core-FiveM/vanta-spawn), [vanta-target](https://github.com/Vanta-Core-FiveM/vanta-target) |
 | `[standalone]` | [oxmysql](https://github.com/overextended/oxmysql) |
 | `[cfx-default]` | FiveM's default resources (map manager, spawn manager, base events and so on) |
 
