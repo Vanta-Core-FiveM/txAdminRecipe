@@ -1,6 +1,6 @@
 # Vanta Core txAdmin Recipe
 
-Sets up a complete FiveM roleplay server on [Vanta Core](https://github.com/Vanta-Core-FiveM/vanta-core) with [txAdmin](https://github.com/citizenfx/txAdmin).
+Sets up a minimal FiveM roleplay server on [Vanta Core](https://github.com/Vanta-Core-FiveM/vanta-core) with [txAdmin](https://github.com/citizenfx/txAdmin): players can connect, create or pick a character, and spawn.
 
 ## Using it
 
@@ -11,25 +11,20 @@ Sets up a complete FiveM roleplay server on [Vanta Core](https://github.com/Vant
    https://raw.githubusercontent.com/Vanta-Core-FiveM/txAdminRecipe/main/vanta.yaml
    ```
 
-3. Follow the rest of the setup. txAdmin downloads every resource, creates the database tables and writes `server.cfg`.
+3. Follow the rest of the setup. txAdmin downloads the resources, creates the database tables and writes `server.cfg`.
 
 ## What it installs
 
 | Folder | Contents |
 |---|---|
-| `[vanta]` | vanta-core, vanta-multicharacter, vanta-spawn |
-| `[qb]` | The QBCore gameplay resources (jobs, inventory, phone, housing, vehicles and more), running through Vanta Core's QBCore compatibility |
-| `[standalone]` | oxmysql, PolyZone, menuv, progressbar, interact-sound, connectqueue, safecracker, screencapture, bob74_ipl |
-| `[voice]` | pma-voice, qb-radio |
-| `[defaultmaps]` | hospital, dealer and prison maps |
+| `[vanta]` | [vanta-core](https://github.com/Vanta-Core-FiveM/vanta-core), [vanta-multicharacter](https://github.com/Vanta-Core-FiveM/vanta-multicharacter), [vanta-spawn](https://github.com/Vanta-Core-FiveM/vanta-spawn) |
+| `[standalone]` | [oxmysql](https://github.com/overextended/oxmysql) |
+| `[cfx-default]` | FiveM's default resources (map manager, spawn manager, base events and so on) |
 
-The qb resources load Vanta Core's locale file (`@vanta-core/shared/locale.lua`); the recipe patches their `fxmanifest.lua` for this.
+txAdmin creates the database; vanta-core creates its tables (players, bans, contacts) on first start, so there is no SQL to import.
 
-## Database
-
-Tables come from the SQL file each resource ships, run in this order: `vanta-core/vanta.sql` first, then each qb resource's own file, then [`sql/vanta-extras.sql`](sql/vanta-extras.sql) for tables no resource ships (`player_warns`).
-
-`qb-vehicleshop`'s `vehshop.sql` is skipped: `qb-garages` already creates `player_vehicles` with the same finance columns, and the `ALTER TABLE` statements in `vehshop.sql` would fail on it.
+There is no inventory, phone, clothing, jobs or voice yet. New characters spawn with a default look. Vanta Core keeps
+QBCore compatibility on, so qb resources can be added to `resources` and `server.cfg` while Vanta versions are built.
 
 ## After installing
 
@@ -39,7 +34,12 @@ Give yourself full permissions by adding your license to `server.cfg`:
 add_principal identifier.license:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx vanta.god
 ```
 
-Change the language with `setr vanta_locale` and `setr qb_locale` (keep them the same).
+Change the language with `setr vanta_locale`.
+
+## Checking the recipe
+
+`node tools/validate_recipe.js --remote` checks the recipe's structure and that every repo, branch, download and
+SQL file it uses exists. It runs on GitHub on every push and weekly.
 
 ## License
 
