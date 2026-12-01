@@ -17,13 +17,13 @@ Sets up a minimal FiveM roleplay server on [Vanta Core](https://github.com/Vanta
 
 | Folder | Contents |
 |---|---|
-| `[vanta]` | [vanta-core](https://github.com/Vanta-Core-FiveM/vanta-core), [vanta-multicharacter](https://github.com/Vanta-Core-FiveM/vanta-multicharacter), [vanta-spawn](https://github.com/Vanta-Core-FiveM/vanta-spawn), [vanta-target](https://github.com/Vanta-Core-FiveM/vanta-target), [vanta-inventory](https://github.com/Vanta-Core-FiveM/vanta-inventory), [vanta-clothing](https://github.com/Vanta-Core-FiveM/vanta-clothing), [vanta-hud](https://github.com/Vanta-Core-FiveM/vanta-hud), [vanta-smallresources](https://github.com/Vanta-Core-FiveM/vanta-smallresources), [vanta-phone](https://github.com/Vanta-Core-FiveM/vanta-phone) |
+| `[vanta]` | [vanta-core](https://github.com/Vanta-Core-FiveM/vanta-core), [vanta-multicharacter](https://github.com/Vanta-Core-FiveM/vanta-multicharacter), [vanta-spawn](https://github.com/Vanta-Core-FiveM/vanta-spawn), [vanta-target](https://github.com/Vanta-Core-FiveM/vanta-target), [vanta-inventory](https://github.com/Vanta-Core-FiveM/vanta-inventory), [vanta-clothing](https://github.com/Vanta-Core-FiveM/vanta-clothing), [vanta-hud](https://github.com/Vanta-Core-FiveM/vanta-hud), [vanta-smallresources](https://github.com/Vanta-Core-FiveM/vanta-smallresources), [vanta-phone](https://github.com/Vanta-Core-FiveM/vanta-phone), [vanta-ambulancejob](https://github.com/Vanta-Core-FiveM/vanta-ambulancejob) |
 | `[standalone]` | [oxmysql](https://github.com/overextended/oxmysql), [pma-voice](https://github.com/AvarianKnight/pma-voice) (voice chat and phone call audio), [bob74_ipl](https://github.com/Bob74/bob74_ipl) (building interiors) |
 | `[cfx-default]` | FiveM's default resources (map manager, spawn manager, base events and so on) |
 
 txAdmin creates the database; the Vanta resources create their tables on first start, so there is no SQL to import.
 
-There are no jobs yet. Vanta Core keeps
+The EMS job is included; other jobs are still to come. Vanta Core keeps
 QBCore compatibility on, so qb resources can be added to `resources` and `server.cfg` while Vanta versions are built.
 
 ## After installing
