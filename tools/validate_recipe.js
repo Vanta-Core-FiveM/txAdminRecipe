@@ -124,10 +124,12 @@ if (remote) {
         let ref = d.ref;
         try {
             if (!ref) ref = gh(['api', `repos/${repo}`, '-q', '.default_branch']).trim();
-            gh(['api', `repos/${repo}/branches/${ref}`, '-q', '.name']);
+            // a branch, or a tag (txAdmin downloads any git ref; pinned releases use tags)
+            try { gh(['api', `repos/${repo}/branches/${ref}`, '-q', '.name']); }
+            catch { gh(['api', `repos/${repo}/git/ref/tags/${ref}`, '-q', '.ref']); }
             branchOf.set(d.dest, { repo, ref });
             remoteChecked++;
-        } catch { fail(`line ${d.line}: ${repo} has no branch ${ref}`); }
+        } catch { fail(`line ${d.line}: ${repo} has no branch or tag ${ref}`); }
     }
 
     for (const t of tasks.filter((x) => x.action === 'download_file')) {

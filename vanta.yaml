@@ -1,9 +1,9 @@
 $engine: 3
 $onesync: on
 name: Vanta Core
-version: 1.7.0
+version: 1.8.0
 author: Vanta Core
-description: A minimal FiveM roleplay server on Vanta Core, a faster and hardened fork of QBCore. Includes character creation and selection, spawning, targeting, inventory, clothing, a HUD, a phone and tablet, and everyday gameplay features (food and drink, seatbelt, carwash, AFK kick), ready to build on.
+description: A minimal FiveM roleplay server on Vanta Core, a faster and hardened fork of QBCore. Includes character creation and selection, spawning, targeting, inventory, clothing, a HUD, a phone and tablet, voice chat, and everyday gameplay features (food and drink, seatbelt, carwash, AFK kick), ready to build on.
 
 tasks:
   # ── Recipe files ──
@@ -34,6 +34,12 @@ tasks:
   - action: unzip
     src: ./tmp/files/oxmysql.zip
     dest: ./resources/[standalone]
+
+  # Voice chat (proximity, and calls on vanta-phone)
+  - action: download_github
+    src: https://github.com/AvarianKnight/pma-voice
+    ref: v6.6.2
+    dest: ./resources/[standalone]/pma-voice
 
   # ── Vanta Core ──
   - action: download_github

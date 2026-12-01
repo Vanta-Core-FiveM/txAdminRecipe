@@ -18,12 +18,12 @@ Sets up a minimal FiveM roleplay server on [Vanta Core](https://github.com/Vanta
 | Folder | Contents |
 |---|---|
 | `[vanta]` | [vanta-core](https://github.com/Vanta-Core-FiveM/vanta-core), [vanta-multicharacter](https://github.com/Vanta-Core-FiveM/vanta-multicharacter), [vanta-spawn](https://github.com/Vanta-Core-FiveM/vanta-spawn), [vanta-target](https://github.com/Vanta-Core-FiveM/vanta-target), [vanta-inventory](https://github.com/Vanta-Core-FiveM/vanta-inventory), [vanta-clothing](https://github.com/Vanta-Core-FiveM/vanta-clothing), [vanta-hud](https://github.com/Vanta-Core-FiveM/vanta-hud), [vanta-smallresources](https://github.com/Vanta-Core-FiveM/vanta-smallresources), [vanta-phone](https://github.com/Vanta-Core-FiveM/vanta-phone) |
-| `[standalone]` | [oxmysql](https://github.com/overextended/oxmysql) |
+| `[standalone]` | [oxmysql](https://github.com/overextended/oxmysql), [pma-voice](https://github.com/AvarianKnight/pma-voice) (voice chat and phone call audio) |
 | `[cfx-default]` | FiveM's default resources (map manager, spawn manager, base events and so on) |
 
 txAdmin creates the database; the Vanta resources create their tables on first start, so there is no SQL to import.
 
-There are no jobs or voice yet (calls connect without audio until pma-voice is added). Vanta Core keeps
+There are no jobs yet. Vanta Core keeps
 QBCore compatibility on, so qb resources can be added to `resources` and `server.cfg` while Vanta versions are built.
 
 ## After installing
