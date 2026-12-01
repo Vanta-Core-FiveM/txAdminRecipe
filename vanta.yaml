@@ -1,9 +1,9 @@
 $engine: 3
 $onesync: on
 name: Vanta Core
-version: 1.5.0
+version: 1.6.0
 author: Vanta Core
-description: A minimal FiveM roleplay server on Vanta Core, a faster and hardened fork of QBCore. Includes character creation and selection, spawning, targeting, inventory, clothing and a HUD, ready to build on.
+description: A minimal FiveM roleplay server on Vanta Core, a faster and hardened fork of QBCore. Includes character creation and selection, spawning, targeting, inventory, clothing, a HUD and everyday gameplay features (food and drink, seatbelt, carwash, AFK kick), ready to build on.
 
 tasks:
   # ── Recipe files ──
@@ -70,6 +70,11 @@ tasks:
     src: https://github.com/Vanta-Core-FiveM/vanta-hud
     ref: main
     dest: ./resources/[vanta]/vanta-hud
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-smallresources
+    ref: main
+    dest: ./resources/[vanta]/vanta-smallresources
 
   # ── Database ──
   # Only connects (txAdmin creates the database and fills in the connection string).
