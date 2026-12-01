@@ -1,9 +1,9 @@
 $engine: 3
 $onesync: on
 name: Vanta Core
-version: 1.8.0
+version: 1.9.0
 author: Vanta Core
-description: A minimal FiveM roleplay server on Vanta Core, a faster and hardened fork of QBCore. Includes character creation and selection, spawning, targeting, inventory, clothing, a HUD, a phone and tablet, voice chat, and everyday gameplay features (food and drink, seatbelt, carwash, AFK kick), ready to build on.
+description: A minimal FiveM roleplay server on Vanta Core, a faster and hardened fork of QBCore. Includes character creation and selection, spawning, targeting, inventory, clothing, a HUD, a phone and tablet, voice chat, building interiors, and everyday gameplay features (food and drink, seatbelt, carwash, AFK kick), ready to build on.
 
 tasks:
   # ── Recipe files ──
@@ -40,6 +40,12 @@ tasks:
     src: https://github.com/AvarianKnight/pma-voice
     ref: v6.6.2
     dest: ./resources/[standalone]/pma-voice
+
+  # GTA Online building interiors (offices, apartments, nightclubs...) and map fixes
+  - action: download_github
+    src: https://github.com/Bob74/bob74_ipl
+    ref: 2.7.1
+    dest: ./resources/[standalone]/bob74_ipl
 
   # ── Vanta Core ──
   - action: download_github
