@@ -1,9 +1,9 @@
 $engine: 3
 $onesync: on
 name: Vanta Core
-version: 1.2.0
+version: 1.3.0
 author: Vanta Core
-description: A minimal FiveM roleplay server on Vanta Core, a faster and hardened fork of QBCore. Includes character selection, spawning and targeting, ready to build on.
+description: A minimal FiveM roleplay server on Vanta Core, a faster and hardened fork of QBCore. Includes character selection, spawning, targeting and inventory, ready to build on.
 
 tasks:
   # ── Recipe files ──
@@ -56,9 +56,14 @@ tasks:
     ref: main
     dest: ./resources/[vanta]/vanta-target
 
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-inventory
+    ref: main
+    dest: ./resources/[vanta]/vanta-inventory
+
   # ── Database ──
   # Only connects (txAdmin creates the database and fills in the connection string).
-  # vanta-core creates its tables itself on first start.
+  # vanta-core and vanta-inventory create their tables themselves on first start.
   - action: connect_database
 
   # ── Clean up ──
