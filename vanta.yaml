@@ -29,7 +29,7 @@ tasks:
   # ── Database driver ──
   - action: download_file
     path: ./tmp/files/oxmysql.zip
-    url: https://github.com/overextended/oxmysql/releases/download/v2.14.1/oxmysql.zip
+    url: https://github.com/overextended/oxmysql/releases/download/v2.14.4/oxmysql.zip
 
   - action: unzip
     src: ./tmp/files/oxmysql.zip
