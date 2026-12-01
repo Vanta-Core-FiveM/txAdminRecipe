@@ -1,6 +1,6 @@
 # Vanta Core txAdmin Recipe
 
-Sets up a minimal FiveM roleplay server on [Vanta Core](https://github.com/Vanta-Core-FiveM/vanta-core) with [txAdmin](https://github.com/citizenfx/txAdmin): players can connect, create a character and design their look, spawn, use targeting, carry items, and shop for clothes.
+Sets up a minimal FiveM roleplay server on [Vanta Core](https://github.com/Vanta-Core-FiveM/vanta-core) with [txAdmin](https://github.com/citizenfx/txAdmin): players can connect, create a character and design their look, spawn, use targeting, carry items, shop for clothes, and see their status, money and speed on the HUD.
 
 ## Using it
 
@@ -17,7 +17,7 @@ Sets up a minimal FiveM roleplay server on [Vanta Core](https://github.com/Vanta
 
 | Folder | Contents |
 |---|---|
-| `[vanta]` | [vanta-core](https://github.com/Vanta-Core-FiveM/vanta-core), [vanta-multicharacter](https://github.com/Vanta-Core-FiveM/vanta-multicharacter), [vanta-spawn](https://github.com/Vanta-Core-FiveM/vanta-spawn), [vanta-target](https://github.com/Vanta-Core-FiveM/vanta-target), [vanta-inventory](https://github.com/Vanta-Core-FiveM/vanta-inventory), [vanta-clothing](https://github.com/Vanta-Core-FiveM/vanta-clothing) |
+| `[vanta]` | [vanta-core](https://github.com/Vanta-Core-FiveM/vanta-core), [vanta-multicharacter](https://github.com/Vanta-Core-FiveM/vanta-multicharacter), [vanta-spawn](https://github.com/Vanta-Core-FiveM/vanta-spawn), [vanta-target](https://github.com/Vanta-Core-FiveM/vanta-target), [vanta-inventory](https://github.com/Vanta-Core-FiveM/vanta-inventory), [vanta-clothing](https://github.com/Vanta-Core-FiveM/vanta-clothing), [vanta-hud](https://github.com/Vanta-Core-FiveM/vanta-hud) |
 | `[standalone]` | [oxmysql](https://github.com/overextended/oxmysql) |
 | `[cfx-default]` | FiveM's default resources (map manager, spawn manager, base events and so on) |
 
