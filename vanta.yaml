@@ -1,7 +1,7 @@
 $engine: 3
 $onesync: on
 name: Vanta Core
-version: 1.16.0
+version: 1.17.0
 author: Vanta Core
 description: A minimal FiveM roleplay server on Vanta Core, a faster and hardened fork of QBCore. Includes character creation and selection, spawning, targeting, inventory, clothing, a HUD, a phone and tablet, chat, EMS and hospitals, voice chat, building interiors, and everyday gameplay features (food and drink, seatbelt, carwash, AFK kick), ready to build on.
 
@@ -123,6 +123,17 @@ tasks:
     src: https://github.com/qbcore-fivem/prison_map
     ref: main
     dest: ./resources/[prison_map]
+
+  # Pillbox hospital interior (vanta-ambulancejob) and the car dealership (vanta-vehicleshop)
+  - action: download_github
+    src: https://github.com/qbcore-fivem/hospital_map
+    ref: main
+    dest: ./resources/[maps]/hospital_map
+
+  - action: download_github
+    src: https://github.com/qbcore-fivem/dealer_map
+    ref: main
+    dest: ./resources/[maps]/dealer_map
 
   # ── Jobs ──
   - action: download_github
