@@ -1,7 +1,7 @@
 $engine: 3
 $onesync: on
 name: Vanta Core
-version: 1.17.0
+version: 1.18.0
 author: Vanta Core
 description: A minimal FiveM roleplay server on Vanta Core, a faster and hardened fork of QBCore. Includes character creation and selection, spawning, targeting, inventory, clothing, a HUD, a phone and tablet, chat, EMS and hospitals, voice chat, building interiors, and everyday gameplay features (food and drink, seatbelt, carwash, AFK kick), ready to build on.
 
@@ -118,6 +118,36 @@ tasks:
     ref: main
     dest: ./resources/[vanta]/vanta-vehiclekeys
 
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-garages
+    ref: main
+    dest: ./resources/[vanta]/vanta-garages
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-vehicleshop
+    ref: main
+    dest: ./resources/[vanta]/vanta-vehicleshop
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-doorlock
+    ref: main
+    dest: ./resources/[vanta]/vanta-doorlock
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-weapons
+    ref: main
+    dest: ./resources/[vanta]/vanta-weapons
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-fuel
+    ref: main
+    dest: ./resources/[vanta]/vanta-fuel
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-shops
+    ref: main
+    dest: ./resources/[vanta]/vanta-shops
+
   # Prison interior (cells, canteen, visiting room) for vanta-prison
   - action: download_github
     src: https://github.com/qbcore-fivem/prison_map
@@ -210,6 +240,11 @@ tasks:
     src: https://github.com/Vanta-Core-FiveM/vanta-diving
     ref: main
     dest: ./resources/[jobs]/vanta-diving
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-pawnshop
+    ref: main
+    dest: ./resources/[jobs]/vanta-pawnshop
 
   # ── Crime ──
   - action: download_github
