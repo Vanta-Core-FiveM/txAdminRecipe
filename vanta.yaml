@@ -1,7 +1,7 @@
 $engine: 3
 $onesync: on
 name: Vanta Core
-version: 1.14.0
+version: 1.15.0
 author: Vanta Core
 description: A minimal FiveM roleplay server on Vanta Core, a faster and hardened fork of QBCore. Includes character creation and selection, spawning, targeting, inventory, clothing, a HUD, a phone and tablet, chat, EMS and hospitals, voice chat, building interiors, and everyday gameplay features (food and drink, seatbelt, carwash, AFK kick), ready to build on.
 
@@ -117,6 +117,119 @@ tasks:
     src: https://github.com/Vanta-Core-FiveM/vanta-vehiclekeys
     ref: main
     dest: ./resources/[vanta]/vanta-vehiclekeys
+
+  # Prison interior (cells, canteen, visiting room) for vanta-prison
+  - action: download_github
+    src: https://github.com/qbcore-fivem/prison_map
+    ref: main
+    dest: ./resources/[prison_map]
+
+  # ── Jobs ──
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-cityhall
+    ref: main
+    dest: ./resources/[jobs]/vanta-cityhall
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-management
+    ref: main
+    dest: ./resources/[jobs]/vanta-management
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-policejob
+    ref: main
+    dest: ./resources/[jobs]/vanta-policejob
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-prison
+    ref: main
+    dest: ./resources/[jobs]/vanta-prison
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-mechanicjob
+    ref: main
+    dest: ./resources/[jobs]/vanta-mechanicjob
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-newsjob
+    ref: main
+    dest: ./resources/[jobs]/vanta-newsjob
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-taxijob
+    ref: main
+    dest: ./resources/[jobs]/vanta-taxijob
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-towjob
+    ref: main
+    dest: ./resources/[jobs]/vanta-towjob
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-busjob
+    ref: main
+    dest: ./resources/[jobs]/vanta-busjob
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-garbagejob
+    ref: main
+    dest: ./resources/[jobs]/vanta-garbagejob
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-truckerjob
+    ref: main
+    dest: ./resources/[jobs]/vanta-truckerjob
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-hotdogjob
+    ref: main
+    dest: ./resources/[jobs]/vanta-hotdogjob
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-recyclejob
+    ref: main
+    dest: ./resources/[jobs]/vanta-recyclejob
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-vineyard
+    ref: main
+    dest: ./resources/[jobs]/vanta-vineyard
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-diving
+    ref: main
+    dest: ./resources/[jobs]/vanta-diving
+
+  # ── Crime ──
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-storerobbery
+    ref: main
+    dest: ./resources/[crime]/vanta-storerobbery
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-houserobbery
+    ref: main
+    dest: ./resources/[crime]/vanta-houserobbery
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-jewelery
+    ref: main
+    dest: ./resources/[crime]/vanta-jewelery
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-bankrobbery
+    ref: main
+    dest: ./resources/[crime]/vanta-bankrobbery
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-truckrobbery
+    ref: main
+    dest: ./resources/[crime]/vanta-truckrobbery
+
+  - action: download_github
+    src: https://github.com/Vanta-Core-FiveM/vanta-scrapyard
+    ref: main
+    dest: ./resources/[crime]/vanta-scrapyard
 
   # ── Database ──
   # Only connects (txAdmin creates the database and fills in the connection string).
